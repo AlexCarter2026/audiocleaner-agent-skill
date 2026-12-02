@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "audiocleaner-agent-skill",
+  "scenario": "Outdoor Cafe Interview with Cafe Chatter & Wind",
+  "tool": "https://audiocleaner.io/ai-voice-isolator",
+  "methodology": "https://audiocleaner.io/methodology",
+  "input": {
+    "source": "cafe-lav-mic.m4a",
+    "backgroundType": "non-stationary-speech-and-cups",
+    "mode": "voice-isolator-foreground-lock"
+  },
+  "expectedQaOutcome": {
+    "speechIntelligibility": "high",
+    "artifactGuard": "blend 5% dry track if consonants thin out"
+  }
+}

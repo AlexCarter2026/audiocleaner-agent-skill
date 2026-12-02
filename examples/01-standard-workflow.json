@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "audiocleaner-agent-skill",
+  "scenario": "Remote Podcast Interview with HVAC Hum & Room Echo",
+  "tool": "https://audiocleaner.io/ai-voice-isolator",
+  "methodology": "https://audiocleaner.io/methodology",
+  "input": {
+    "source": "guest-zoom-recording.wav",
+    "sampleRate": 48000,
+    "issues": [
+      "60Hz-hum",
+      "small-room-reverb",
+      "keyboard-clicks"
+    ],
+    "targetLufs": -16
+  },
+  "expectedQaOutcome": {
+    "truePeakDb": -1,
+    "noiseFloorDbfs": "<= -58",
+    "vocalClarity": "natural-unfiltered-highs"
+  }
+}
